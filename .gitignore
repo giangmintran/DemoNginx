@@ -1,0 +1,51 @@
+# ===============================
+# ASP.NET Core
+# ===============================
+
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Publish output
+publish/
+
+# Logs
+*.log
+
+# Secret configuration files
+appsettings.*.json
+secrets.json
+
+# ===============================
+# Docker
+# ===============================
+
+# Ignore Dockerfile generated artifacts if any
+**/Dockerfile.*
+
+# Ignore Docker Compose override files
+docker-compose.override.yml
+
+# Ignore Docker volumes (optional, usually runtime data)
+docker/data/
+docker/volumes/
+
+# Ignore temporary files from Docker builds
+**/tmp/
+**/temp/
